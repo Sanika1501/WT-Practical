@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Web Page</title>
+
+    <style>
+        /* -----------------------------
+           GENERAL STYLING
+        ----------------------------- */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #222;
+            background-color: white;
+        }
+
+
+        /* -----------------------------
+           HEADER / NAVBAR
+        ----------------------------- */
+
+        header {
+            background: linear-gradient(to right, #15145e, #34209a);
+            color: white;
+            padding: 18px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            border: 3px solid white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+        }
+
+        .site-title {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .tagline {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+
+        /* -----------------------------
+           NAVIGATION
+        ----------------------------- */
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* -----------------------------
+           MAIN CONTAINER
+        ----------------------------- */
+
+        main {
+            padding: 25px 30px;
+        }
+
+        h1 {
+            color: #111;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+
+        /* -----------------------------
+           INTRODUCTION
+        ----------------------------- */
+
+        .intro {
+            padding-bottom: 20px;
+            border-bottom: 1px solid #aaa;
+        }
+
+
+        /* -----------------------------
+           THREE COLUMN SECTION
+        ----------------------------- */
+
+        .content-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            padding: 25px 0;
+        }
+
+        .content-box {
+            min-height: 280px;
+        }
+
+        .content-box h2 {
+            color: #18205e;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+
+        /* -----------------------------
+           TEXT FORMATTING
+        ----------------------------- */
+
+        .bold-text {
+            font-weight: bold;
+        }
+
+        .italic-text {
+            font-style: italic;
+        }
+
+        .underline-text {
+            text-decoration: underline;
+        }
+
+        .highlight-text {
+            background-color: yellow;
+        }
+
+        .important-text {
+            color: red;
+            font-weight: bold;
+        }
+
+        .emphasis-text {
+            color: green;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+
+        /* -----------------------------
+           LISTS
+        ----------------------------- */
+
+        ol,
+        ul {
+            padding-left: 25px;
+            line-height: 1.8;
+        }
+
+
+        /* -----------------------------
+           IMAGE
+        ----------------------------- */
+
+        .sample-image {
+            width: 100%;
+            max-width: 300px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 2px;
+        }
+
+
+        /* -----------------------------
+           FAVORITE WEBSITE BOX
+        ----------------------------- */
+
+        .website-box {
+            background-color: #eeeafa;
+            border: 1px solid #c6bfe5;
+            padding: 18px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .website-box h2 {
+            color: #18205e;
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        .website-box a {
+            color: #0000cc;
+            font-weight: bold;
+        }
+
+
+        /* -----------------------------
+           FOOTER
+        ----------------------------- */
+
+        footer {
+            background: linear-gradient(to right, #20106b, #3b1698);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+
+        /* -----------------------------
+           RESPONSIVE DESIGN
+        ----------------------------- */
+
+        @media (max-width: 800px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <div class="logo-section">
+
+            <div class="logo">
+                &lt;/&gt;
+            </div>
+
+            <div>
+                <div class="site-title">
+                    Web Technology Lab
+                </div>
+
+                <div class="tagline">
+                    Learn • Practice • Build
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Courses</a>
+            <a href="#">Contact</a>
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+        <!-- Welcome Section -->
+
+        <section class="intro">
+
+            <h1>
+                Welcome to Web Technology Lab
+            </h1>
+
+            <p>
+                This is a paragraph. HTML is used to create web pages.
+            </p>
+
+            <p>
+                It is easy to learn and widely used in web development.
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             THREE COLUMN CONTENT
+        ========================== -->
+
+        <section class="content-container">
+
+
+            <!-- TEXT FORMATTING -->
+
+            <div class="content-box">
+
+                <h2>Text Formatting</h2>
+
+                <p>
+                    This is <span class="bold-text">bold text</span>.
+                </p>
+
+                <p>
+                    This is <span class="italic-text">italic text</span>.
+                </p>
+
+                <p>
+                    This is
+                    <span class="underline-text">
+                        underlined text
+                    </span>.
+                </p>
+
+                <p>
+                    This is
+                    <span class="highlight-text">
+                        highlighted text
+                    </span>.
+                </p>
+
+                <p>
+                    H<sub>2</sub>O (Subscript)
+                </p>
+
+                <p>
+                    (a+b)<sup>2</sup> (Superscript)
+                </p>
+
+                <p>
+                    <span class="important-text">
+                        This is important text.
+                    </span>
+                </p>
+
+                <p>
+                    <span class="emphasis-text">
+                        This is emphasized text.
+                    </span>
+                </p>
+
+            </div>
+
+
+
+            <!-- LISTS -->
+
+            <div class="content-box">
+
+                <h2>Lists in HTML</h2>
+
+                <h3>Ordered List</h3>
+
+                <ol>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ol>
+
+
+                <h3>Unordered List</h3>
+
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+            </div>
+
+
+
+            <!-- IMAGE -->
+
+            <div class="content-box">
+
+                <h2>Sample Image</h2>
+
+                <img
+                    class="sample-image"
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80"
+                    alt="Beautiful mountain landscape"
+                >
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             FAVORITE WEBSITE
+        ========================== -->
+
+        <section class="website-box">
+
+            <h2>My Favorite Website</h2>
+
+            <p>
+                Click the link below to visit Google:
+            </p>
+
+            <a href="https://www.google.com" target="_blank">
+                Visit Google ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        © 2024 Web Technology Lab |
+        All Rights Reserved
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+
+/* MAIN AREA */
+
+.main {
+    display: flex;
+    padding: 20px;
+}
+
+
+/* LEFT SIDE */
+
+.sidebar {
+    width: 25%;
+    border: 1px solid black;
+    padding: 20px;
+    margin-right: 20px;
+}
+
+
+/* RIGHT SIDE */
+
+.content {
+    width: 75%;
+    border: 1px solid black;
+    padding: 20px;
+}
+
+
+/* INDIVIDUAL BLOGS */
+
+.blog {
+    border: 1px solid gray;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+}
